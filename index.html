@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Boss Minh</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="intro-overlay">
+        <div class="intro-content">
+            <h2 class="reveal-text">Gửi tới Anh Minh...</h2>
+            <button id="start-btn">Khám phá điều bất ngờ</button>
+        </div>
+    </div>
+
+    <div id="particles-js"></div>
+
+    <main class="main-container">
+        <div class="decor-layer">
+            <div class="balloon-item"></div>
+            <div class="balloon-item"></div>
+        </div>
+
+        <section class="premium-card">
+            <div class="date-hero">
+                <span class="day">06</span>
+                <span class="divider"></span>
+                <span class="month-year">01.2025</span>
+            </div>
+
+            <div class="boss-avatar-wrapper">
+                <div class="gold-ring"></div>
+                <img src="anh-sep.jpg" alt="Sếp Minh" class="boss-img">
+            </div>
+
+            <div class="content-text">
+                <h1 class="title">HAPPY BIRTHDAY <br><span>SẾP MINH</span></h1>
+                
+                <div class="message-box">
+                    <p class="wish">"Chúc mừng sinh nhật <strong>anh Mưn</strong>!"</p>
+                    <p class="wish-detail">Chúc anh thật nhiều sức khỏe và vạn sự như ý,</p>
+			tỉ sự như mơ nhaaa ✨</p>
+                    <p class="signature">Happy Birthday to youuu!! 🥂</p>
+                </div>
+
+                <div class="cake-icon">🎂</div>
+            </div>
+
+            <div class="music-player">
+                <button id="music-toggle" class="play-btn">
+                    <span class="icon">🎵</span>
+                    <span class="text">Bật nhạc</span>
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <audio id="bg-music" loop>
+        <source src="nhac-sinh-nhat.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
